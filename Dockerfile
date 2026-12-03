@@ -1,5 +1,8 @@
 FROM python:3.12-slim
 
+LABEL org.opencontainers.image.source=https://github.com/lfguimara/flask-ghcr
+LABEL org.opencontainers.image.description="Aplicação Flask simples publicada no GHCR"
+
 WORKDIR /app
 
 COPY requirements.txt .
