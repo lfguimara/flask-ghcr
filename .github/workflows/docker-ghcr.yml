@@ -35,7 +35,7 @@ jobs:
         run: |
           docker run -d --name teste -p 5000:5000 $IMAGE:latest
           sleep 3
-          curl --fail http://localhost:5000/health
+          curl --fail http://localhost:5000/ | grep "Prática: GHCR"
 
       - name: Enviar imagem para o GHCR
         run: |
